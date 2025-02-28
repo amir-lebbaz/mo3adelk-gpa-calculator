@@ -1,0 +1,177 @@
+/* إعادة ضبط عام */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: Arial, sans-serif; /* خط عام للصفحة */
+}
+
+/* تحسين الجسم */
+body {
+    background-color: rgba(76, 189, 74, 0.406);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+/* تحسين العنوان */
+#h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: rgba(10, 91, 34, 0.705);
+    border: 2px solid rgba(70, 70, 70, 0.491);
+    border-radius: 25px 25px 0 0;
+    background-color: rgba(205, 203, 124, 0.295);
+    padding: 1rem;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.459);
+    width: 100%;
+    max-width: 500px;
+    font-size: 1.5rem;
+}
+
+/* تحسين العنصر الرئيسي */
+main {
+    background-color: rgba(128, 148, 142, 0.201);
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius: 25px;
+    box-shadow: 1px 1px 10px 10px rgba(0, 0, 0, 0.215);
+    padding: 1rem;
+}
+
+/* تحسين منطقة الإدخال */
+#inputs {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* تحسين كل قسم من الأقسام */
+.lol {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+    border-radius: 20px;
+    border: 1px solid rgba(127, 163, 127, 0.162);
+    background-color: rgba(255, 255, 255, 0.2); /* خلفية شفافة */
+    margin-bottom: 1rem;
+}
+
+/* تحسين النصوص */
+p {
+    margin: 0.5rem 0;
+    font-size: 1rem;
+    color: #333;
+}
+
+/* تحسين حقول الإدخال */
+input[type="number"] {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid rgba(70, 70, 70, 0.491);
+    border-radius: 10px;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    background-color: rgba(255, 255, 255, 0.8); /* خلفية شفافة */
+}
+
+/* تحسين الألوان للنصوص */
+.e { color: rgba(40, 144, 121, 0.626); }
+.d { color: rgb(21, 97, 27); }
+.p { color: rgb(5, 154, 17); }
+
+/* تحسين منطقة الإخراج */
+#outputs {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* تحسين الزر */
+#button {
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 1rem;
+    border: 2px solid rgba(113, 226, 126, 0.998);
+    color: black;
+    border-radius: 20px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.368);
+    background-color: rgba(226, 252, 228, 0.783);
+    width: 100%;
+    max-width: 300px;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+#button:hover {
+    background-color: rgba(210, 236, 210, 0.783);
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.199);
+}
+
+/* تحسين النتائج */
+#fo9, #t7t {
+    display: none;
+    width: 100%;
+    max-width: 300px;
+    font-size: 1rem;
+    padding: 1rem;
+    border: 2px solid;
+    color: black;
+    border-radius: 20px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.368);
+    background-color: rgba(226, 252, 250, 0.783);
+    text-align: center;
+    margin: 0.5rem 0;
+}
+
+#t7t {
+    border-color: rgba(226, 126, 113, 0.998);
+    background-color: rgba(252, 226, 226, 0.783);
+}
+
+/* Media Queries للتكيف مع الهواتف */
+@media (max-width: 480px) {
+    body {
+        padding: 0.5rem;
+    }
+
+    #h2 {
+        font-size: 1.2rem;
+        padding: 0.8rem;
+    }
+
+    main {
+        padding: 0.8rem;
+    }
+
+    .lol {
+        padding: 0.8rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+
+    input[type="number"] {
+        font-size: 0.9rem;
+        padding: 0.4rem;
+    }
+
+    #fo9, #t7t, #button {
+        font-size: 0.9rem;
+        padding: 0.8rem;
+    }
+}
